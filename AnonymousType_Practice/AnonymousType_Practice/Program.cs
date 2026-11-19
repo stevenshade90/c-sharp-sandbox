@@ -7,6 +7,8 @@
             BuildAnonymousType("George Orwell", "1984", 1949, 9.99);
             BuildAnonymousType("Harper Lee", "To Kill a Mockingbird", 1960, 7.99);
             BuildAnonymousType("Stephen King", "The Shining", 1977, 8.99);
+
+            Console.WriteLine($"Something random: {new { Name = "Steve", Age = 50, Location = "USA" }}");
         }
 
         static void BuildAnonymousType(string author, string book, int publishedYear, double price)
