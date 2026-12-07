@@ -1,6 +1,4 @@
-﻿using File_Deduplicator.Methods;
-using File_Deduplicator.UserClass;
-using Microsoft.Extensions.Logging;
+﻿using Microsoft.Extensions.Logging;
 
 namespace File_Deduplicator
 {
